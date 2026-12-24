@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Farhan Ellahi — Senior Full-Stack Developer | AI Developer",
-    "description": "Farhan Ellahi, Senior Full-Stack Developer and AI Developer. 7+ years, 50+ projects, Upwork Top Rated. Available for remote jobs and freelance projects.",
+    "description": "Farhan Ellahi, Senior Full-Stack Developer and AI Developer. 7+ years, 20+ Upwork contracts, Upwork Top Rated. Available for remote jobs and freelance projects.",
     "brand": "Farhan Ellahi",
     "footer": "© 2026 Farhan Ellahi · Rahim Yar Khan, Pakistan"
   },
@@ -20,9 +20,8 @@
   },
   "stats": [
     { "value": "7+", "label": "Years" },
-    { "value": "50+", "label": "Projects" },
-    { "value": "Top Rated", "label": "Upwork" },
-    { "value": "100%", "label": "Job Success" }
+    { "value": "20+", "label": "Upwork contracts" },
+    { "value": "Top Rated", "label": "Upwork" }
   ],
   "about": {
     "title": "About",
@@ -36,6 +35,14 @@
     "title": "Experience",
     "items": [
       {
+        "role": "Lead Full Stack Developer (Contract)",
+        "company": "BSM Backlinks",
+        "link": "",
+        "period": "Aug 2026 — Present",
+        "text": "Lead developer on the company's web platform, building and shipping features with JavaScript and AI-assisted development (Claude Code).",
+        "logo": ""
+      },
+      {
         "role": "Founder",
         "company": "NanoSoft",
         "link": "https://thenanosoft.com",
@@ -47,16 +54,16 @@
         "role": "Full-Stack Developer (Contract)",
         "company": "Prestige Worldwide",
         "link": "https://grail.prestigeworldwide.luxury",
-        "period": "2025 — 2026",
+        "period": "Aug 2025 — May 2026",
         "text": "Sole developer for a luxury e-commerce catalog of 30,000+ products. Built the WooCommerce storefront and a multi-criteria filter and search system.",
         "logo": ""
       },
       {
         "role": "Freelance Full-Stack Developer",
-        "company": "Upwork",
+        "company": "Fiverr, direct clients, Upwork (since Jan 2025)",
         "link": "",
-        "period": "Nov 2018 — Present",
-        "text": "20+ completed projects. Top Rated, 100% Job Success. Shopify, WordPress, WooCommerce, custom plugins, security and speed work.",
+        "period": "2020 — Present",
+        "text": "20+ completed Upwork contracts. Top Rated. Shopify, WordPress, WooCommerce, custom plugins, security and speed work.",
         "logo": ""
       },
       {
@@ -68,7 +75,7 @@
         "logo": ""
       },
       {
-        "role": "Junior Frontend Developer",
+        "role": "WordPress Developer",
         "company": "Bitsclan IT Solutions, Lahore",
         "link": "",
         "period": "Apr 2022 — May 2022",
